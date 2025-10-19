@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "mladenmod:block/broken_machine_top",
+    "side": "mladenmod:block/broken_machine"
+  }
+}

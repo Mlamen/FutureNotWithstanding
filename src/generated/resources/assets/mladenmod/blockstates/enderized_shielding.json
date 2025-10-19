@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "mladenmod:block/enderized_shielding_horizontal",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "mladenmod:block/enderized_shielding"
+    },
+    "axis=z": {
+      "model": "mladenmod:block/enderized_shielding_horizontal",
+      "x": 90
+    }
+  }
+}

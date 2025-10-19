@@ -1,0 +1,22 @@
+{
+
+  "structures": [
+    {
+      "structure": "mladenmod:beacon_1",
+      "weight": 1
+    }
+  ],
+  "placement": {
+
+    "salt": 1642136471,
+
+
+    "spacing": 60,
+
+
+    "separation": 30,
+
+
+    "type": "minecraft:random_spread"
+  }
+}

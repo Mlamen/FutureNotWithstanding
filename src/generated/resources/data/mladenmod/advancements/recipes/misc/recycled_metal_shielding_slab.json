@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_recycled_metal_shielding": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "mladenmod:recycled_metal_shielding"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "mladenmod:recycled_metal_shielding_slab"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_recycled_metal_shielding",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "mladenmod:recycled_metal_shielding_slab"
+    ]
+  },
+  "sends_telemetry_event": false
+}

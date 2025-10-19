@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "bottom": "mladenmod:block/shielding_block",
+    "side": "mladenmod:block/shielding_block",
+    "top": "mladenmod:block/shielding_block"
+  }
+}

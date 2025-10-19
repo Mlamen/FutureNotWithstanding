@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "mladenmod:teleportation_schematic"
+    },
+    {
+      "item": "mladenmod:shielding_wafer"
+    },
+    {
+      "item": "mladenmod:stable_core"
+    },
+    {
+      "item": "minecraft:stick"
+    }
+  ],
+  "result": {
+    "item": "mladenmod:usb_stick"
+  }
+}

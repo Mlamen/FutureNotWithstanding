@@ -1,0 +1,29 @@
+{
+  "variants": {
+    "facing=down": {
+      "model": "mladenmod:block/puter_block",
+      "x": 180
+    },
+    "facing=east": {
+      "model": "mladenmod:block/puter_block",
+      "x": 90,
+      "y": 90
+    },
+    "facing=north": {
+      "model": "mladenmod:block/puter_block",
+      "x": 90
+    },
+    "facing=south": {
+      "model": "mladenmod:block/puter_block",
+      "x": 270
+    },
+    "facing=up": {
+      "model": "mladenmod:block/puter_block"
+    },
+    "facing=west": {
+      "model": "mladenmod:block/puter_block",
+      "x": 90,
+      "y": 270
+    }
+  }
+}

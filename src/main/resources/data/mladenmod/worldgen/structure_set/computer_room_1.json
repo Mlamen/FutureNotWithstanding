@@ -1,0 +1,22 @@
+{
+
+  "structures": [
+    {
+      "structure": "mladenmod:computer_room_1",
+      "weight": 1
+    }
+  ],
+  "placement": {
+
+    "salt": 1642136477,
+
+
+    "spacing": 72,
+
+
+    "separation": 30,
+
+
+    "type": "minecraft:random_spread"
+  }
+}

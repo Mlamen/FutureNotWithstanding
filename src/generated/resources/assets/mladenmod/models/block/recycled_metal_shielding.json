@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "mladenmod:block/recycled_metal_shielding_top",
+    "side": "mladenmod:block/recycled_metal_shielding"
+  }
+}

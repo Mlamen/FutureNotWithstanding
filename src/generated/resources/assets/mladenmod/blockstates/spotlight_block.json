@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "mladenmod:block/spotlight_block"
+    }
+  }
+}

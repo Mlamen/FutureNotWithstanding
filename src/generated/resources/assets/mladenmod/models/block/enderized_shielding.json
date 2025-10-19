@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "mladenmod:block/enderized_shielding_top",
+    "side": "mladenmod:block/enderized_shielding"
+  }
+}

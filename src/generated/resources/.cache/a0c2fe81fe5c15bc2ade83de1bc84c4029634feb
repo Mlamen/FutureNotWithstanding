@@ -1,0 +1,7 @@
+// 1.20.1	2025-10-18T14:19:32.6892468	Tags for minecraft:block mod id mladenmod
+df03d9e884e507f7ecf2b4a6f8926c27d07ca8e1 data/forge/tags/blocks/needs_netherite_tool.json
+4428663bf7315acb5dc0c69b53c411e22fee3c9d data/minecraft/tags/blocks/mineable/axe.json
+c044dd4cd6a43964861d091fa001129f0ede2d89 data/minecraft/tags/blocks/mineable/pickaxe.json
+1335f0ccdf075f6acd2a40fb7d572b0485d62804 data/minecraft/tags/blocks/mineable/shovel.json
+2d21aaaec22d2a304eefd2ae41bc3714638864d6 data/minecraft/tags/blocks/needs_diamond_tool.json
+eb4ff89a69f6a649a005a0999fbef10b491b59d7 data/mladenmod/tags/blocks/unmineable_block.json

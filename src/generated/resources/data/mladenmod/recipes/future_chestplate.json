@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "mladenmod:chestplate_schematic"
+    },
+    {
+      "item": "mladenmod:shielding_wafer"
+    },
+    {
+      "item": "mladenmod:stable_core"
+    }
+  ],
+  "result": {
+    "item": "mladenmod:future_chestplate"
+  }
+}

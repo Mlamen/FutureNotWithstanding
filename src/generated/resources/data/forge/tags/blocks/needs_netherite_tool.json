@@ -1,0 +1,28 @@
+{
+  "values": [
+    "mladenmod:shielding_block",
+    "mladenmod:framed_shielding",
+    "mladenmod:enderized_shielding",
+    "mladenmod:repaired_machine",
+    "mladenmod:spotlight_block",
+    "mladenmod:refined_endstone",
+    "mladenmod:recycled_metal_shielding",
+    "mladenmod:shielding_slab",
+    "mladenmod:enderized_shielding_slab",
+    "mladenmod:recycled_metal_shielding_slab",
+    "mladenmod:enderized_shielding_stairs",
+    "mladenmod:recycled_metal_shielding_stairs",
+    "mladenmod:recycled_metal_shielding_fence",
+    "mladenmod:shielding_panels",
+    "mladenmod:puter_block",
+    "mladenmod:broken_machine",
+    "mladenmod:shielding_door",
+    "mladenmod:shielding_trapdoor",
+    "mladenmod:enderized_shielding_button",
+    "mladenmod:shielding_pressure_plate",
+    "mladenmod:enderized_shielding_pressure_plate",
+    "mladenmod:recycled_metal_shielding_pressure_plate",
+    "mladenmod:recycled_metal_shielding_button",
+    "mladenmod:shielding_pressure_plate"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "mladenmod:block/shielding_slab"
+    },
+    "type=double": {
+      "model": "mladenmod:block/shielding_block"
+    },
+    "type=top": {
+      "model": "mladenmod:block/shielding_slab_top"
+    }
+  }
+}

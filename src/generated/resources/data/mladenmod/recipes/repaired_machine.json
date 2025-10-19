@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "mladenmod:broken_machine"
+    },
+    "C": {
+      "item": "mladenmod:repaired_module"
+    },
+    "X": {
+      "item": "mladenmod:enderized_shielding"
+    }
+  },
+  "pattern": [
+    "XCX",
+    "CAC",
+    "XCX"
+  ],
+  "result": {
+    "item": "mladenmod:repaired_machine"
+  },
+  "show_notification": true
+}

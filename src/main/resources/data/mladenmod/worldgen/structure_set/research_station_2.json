@@ -1,0 +1,17 @@
+{
+  "structures": [
+    {
+      "structure": "mladenmod:research_station_2",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "salt": 1642136412,
+
+    "spacing": 80,
+
+    "separation": 30,
+
+    "type": "minecraft:random_spread"
+  }
+}

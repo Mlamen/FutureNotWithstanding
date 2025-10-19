@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "X": {
+      "item": "mladenmod:shielding_block"
+    }
+  },
+  "pattern": [
+    "XX"
+  ],
+  "result": {
+    "count": 9,
+    "item": "mladenmod:shielding_pressure_plate"
+  },
+  "show_notification": true
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "minecraft:end_rod"
+    },
+    "X": {
+      "item": "mladenmod:shielding_wafer"
+    }
+  },
+  "pattern": [
+    "XXX",
+    "XAX",
+    "XXX"
+  ],
+  "result": {
+    "item": "mladenmod:spotlight_block"
+  },
+  "show_notification": true
+}

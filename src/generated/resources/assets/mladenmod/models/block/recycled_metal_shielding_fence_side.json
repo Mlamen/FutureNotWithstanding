@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/fence_side",
+  "textures": {
+    "texture": "mladenmod:block/recycled_metal_shielding"
+  }
+}

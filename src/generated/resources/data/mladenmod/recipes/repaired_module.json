@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "mladenmod:teleportation_schematic"
+    },
+    "X": {
+      "item": "mladenmod:enderized_shielding_wafer"
+    }
+  },
+  "pattern": [
+    "XXX",
+    "XAX",
+    "XXX"
+  ],
+  "result": {
+    "item": "mladenmod:repaired_module"
+  },
+  "show_notification": true
+}

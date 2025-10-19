@@ -1,0 +1,17 @@
+{
+  "structures": [
+    {
+      "structure": "mladenmod:sunken_crossroads",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "salt": 1642136413,
+
+    "spacing": 80,
+
+    "separation": 35,
+
+    "type": "minecraft:random_spread"
+  }
+}

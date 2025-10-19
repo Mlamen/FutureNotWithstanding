@@ -1,0 +1,22 @@
+{
+
+  "structures": [
+    {
+      "structure": "mladenmod:bridge_1",
+      "weight": 1
+    }
+  ],
+  "placement": {
+
+    "salt": 1642136473,
+
+
+    "spacing": 40,
+
+
+    "separation": 10,
+
+
+    "type": "minecraft:random_spread"
+  }
+}

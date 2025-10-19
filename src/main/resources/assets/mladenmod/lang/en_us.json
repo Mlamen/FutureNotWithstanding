@@ -1,0 +1,62 @@
+{
+
+
+  "block.mladenmod.crate_block" : "Crate",
+  "block.mladenmod.drywall_block" : "Drywall",
+
+  "block.mladenmod.shielding_block" : "Shielding Block",
+  "block.mladenmod.enderized_Shielding" : "Enderized Shielding Block",
+  "block.mladenmod.recycled_metal_shielding" : "Recycled Metal Shielding Block",
+  "block.mladenmod.barren_earth" : "Barren Earth",
+  "creativetab.mladen_tab" : "Future Not Withstanding",
+  "block.mladenmod.shielding_panels" : "Shielding Panels",
+  "block.mladenmod.refined_endstone" : "Refined Endstone",
+
+  "item.mladenmod.future_helmet" : "Future Helmet",
+  "item.mladenmod.future_chestplate" : "Future Chestplate",
+  "item.mladenmod.future_leggings" : "Future Leggings",
+  "item.mladenmod.future_boots" : "Future Boots",
+
+  "item.mladenmod.nano_chitin" : "Nanochitin",
+  "item.mladenmod.shielding_wafer" : "Shielding Wafer",
+  "item.mladenmod.enderized_shielding_wafer" : "Enderized Shielding Wafer",
+  "item.mladenmod.recycled_metal_shielding_wafer" : "Recycled Metal Shielding Wafer",
+  "item.mladenmod.ender_core" : "Ender Core",
+  "item.mladenmod.stable_core" : "Stable Core",
+  "item.mladenmod.schem_item" : "Information Module",
+  "item.mladenmod.salvaged_mechanism" : "Salvaged Mechanism",
+  "item.mladenmod.salvaged_metal" : "Salvaged Metal",
+  "item.mladenmod.helmet_schematic" : "Helmet Schematic",
+  "item.mladenmod.chestplate_schematic" : "Chestplate Schematic",
+  "item.mladenmod.leggings_schematic" : "Leggings Schematic",
+  "item.mladenmod.boots_schematic" : "Boots Schematic",
+
+  "item.mladenmod.teleportation_schematic" : "Teleportation Schematic",
+  "item.mladenmod.usb_stick": "Ultra Spatial Beaming Stick",
+  "item.mladenmod.repaired_module" : "Repaired Module",
+
+
+  "block.mladenmod.enderized_shielding_slab": "Enderized Shielding Slab",
+  "block.mladenmod.recycled_metal_shielding_slab": "Recycled Metal Shielding Slab",
+  "block.mladenmod.shielding_slab": "Shielding Slab",
+  "block.mladenmod.enderized_shielding_stairs": "Enderized Shielding Stairs",
+  "block.mladenmod.recycled_metal_shielding_stairs": "Recycled Metal Stairs",
+  "block.mladenmod.recycled_metal_shielding_fence": "Recycled Metal Bars",
+  "block.mladenmod.refined_endstone_button": "Refined Endstone Button",
+  "block.mladenmod.enderized_shielding_button": "Enderized Button",
+  "block.mladenmod.recycled_metal_shielding_button": "Recycled Metal Button",
+  "block.mladenmod.shielding_pressure_plate": "Shielding Pressure Plate",
+  "block.mladenmod.enderized_shielding_pressure_plate": "Enderized Pressure Plate",
+  "block.mladenmod.recycled_metal_shielding_pressure_plate": "Recycled Metal Pressure Plate",
+  "block.mladenmod.shielding_door": "Shielding Door",
+  "block.mladenmod.shielding_trapdoor": "Shielding Trapdoor",
+
+  "item.mladenmod.puterbug_spawn_egg" : "Puterbug Spawn Egg",
+  "entity.mladenmod.puterbug": "Nano Bug",
+  "block.mladenmod.puter_block": "Whirring Block",
+  "block.mladenmod.repaired_machine": "Repaired Machine",
+  "block.mladenmod.broken_machine": "Broken Machine",
+  "block.mladenmod.framed_shielding": "Framed Shielding Block",
+  "block.mladenmod.spotlight_block": "Spotlight",
+  "block.mladenmod.future_chest": "Future Chest"
+}

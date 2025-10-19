@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "mladenmod:block/shielding_panels_top",
+    "side": "mladenmod:block/shielding_panels"
+  }
+}

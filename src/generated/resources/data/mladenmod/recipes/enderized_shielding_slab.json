@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "X": {
+      "item": "mladenmod:enderized_shielding"
+    }
+  },
+  "pattern": [
+    "XXX"
+  ],
+  "result": {
+    "count": 9,
+    "item": "mladenmod:enderized_shielding_slab"
+  },
+  "show_notification": true
+}

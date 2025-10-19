@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "mladenmod:block/recycled_metal_shielding_slab"
+    },
+    "type=double": {
+      "model": "mladenmod:block/recycled_metal_shielding"
+    },
+    "type=top": {
+      "model": "mladenmod:block/recycled_metal_shielding_slab_top"
+    }
+  }
+}

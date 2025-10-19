@@ -1,0 +1,22 @@
+{
+
+  "structures": [
+    {
+      "structure": "mladenmod:bridge_crossroads_2",
+      "weight": 1
+    }
+  ],
+  "placement": {
+
+    "salt": 1642136476,
+
+
+    "spacing": 90,
+
+
+    "separation": 50,
+
+
+    "type": "minecraft:random_spread"
+  }
+}
